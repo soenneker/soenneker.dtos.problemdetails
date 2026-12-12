@@ -52,5 +52,5 @@ public record ProblemDetailsDto
     /// The runtime types produced while deserializing extension values depend on the selected serializer.
     /// </remarks>
     [System.Text.Json.Serialization.JsonExtensionData]
-    public IDictionary<string, object> Extensions { get; } = new Dictionary<string, object>(StringComparer.Ordinal);
+    public IDictionary<string, object> Extensions { get; init; } = new Dictionary<string, object>(StringComparer.Ordinal);
 }
